@@ -47,6 +47,6 @@ txt
 
 通过在域名根目录下创建指定的文件验证域名所有权
 
-例如：创建文件 irmvo302.htm 文件内容 NtdutxbskfhWvP3OffXW
+例如：创建文件 irmvo302.txt 文件内容 NtdutxbskfhWvP3OffXW
 
-系统会定时尝试访问 <http://xxx.domain/irmvo302.htm> 这个文件,若能访问到 并且内容匹配即可完成域名所有权验证。
+系统会定时尝试访问 <http://xxx.domain/irmvo302.txt> 这个文件,若能访问到 并且内容匹配即可完成域名所有权验证。
